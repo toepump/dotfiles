@@ -4,10 +4,12 @@
   "defaultTools": [
     "+codemode"
   ],
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:pi-web-access",
-    "npm:@juicesharp/rpiv-ask-user-question"
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@narumitw/pi-plan-mode",
+    "npm:pi-zentui"
   ],
   "enabledModels": [
     "opencode-go/deepseek-v4.1-flash",
@@ -15,7 +17,8 @@
   ],
   "theme": "dark",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.66.0"
   },
   "radiusIntroShown": true
 }
